@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.8;
+    
+    
+}
+
+body{
+    background-color: white;
+    color: brown;
+    line-height:4.6;
+    font-size: 1rem;
+    
+    padding: 30px;
+    border: 30px;
+    margin: 0;
+}
+
+/* Header */
+.webpage{
+    background-color: antiquewhite;
+    color: brown;
+    text-align: center;
+    padding: 30px;
+
+       
+
+
+}
+.mission{
+    text-align: center;
+}
+.pathways{
+    text-align: center;
+}
+.pp{
+    text-align: left;
+}
+.contact{
+    text-align: center;
+    
+
+}
+.contact-box{
+    background-color: antiquewhite;
+    color: black;
+    display: flex;
+}
+.contact-left{
+    flex-basis: 60%;
+    padding: 40px 60px ;
+}
+.contact-right{
+    flex-basis: 40%;
+    padding: 40px;
+    background-color: lemonchiffon;
+    color: black;
+}
+h2{
+    margin: bottom 10px;
+
+
+}
+.contact{
+   margin-bottom: 40px; 
+}
+.input-row{
+    display:flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.input-row .input-group{
+flex-basis: 45%;
+
+
+}
+.input{
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    outline: none;
+    padding-bottom: 5px;
+
+}
+.textarea{
+    width: 100px;
+    border: 1px solid #ccc;
+    outline: none;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.label{
+    margin-bottom: 6px;
+    display: block;
+    color: #1c00b5;
+    
+}
+ button{
+    background-color: cornflowerblue;
+    width: 100px;
+    border: none;
+    outline: none;
+    color: #fff;
+    height: 40px;
+    border-radius: 30px;
+    margin-top: 20px;
+    margin-left: 30px;
+    
+    
+}
+.contact-left h3{
+    color: antiquewhite;
+    font-weight: 30px;
+    margin-bottom: 30px;
+
+}
+ .contact-right h3{
+    font-weight: 600;
+    margin-bottom: 30px;
+    
+ 
+    
+}
+    
+/*responsive design*/
+
+    
+}
+
+
+
+
+
+
+
